@@ -5,3 +5,7 @@ evaluate
 peft
 bitsandbytes
 torch
+mlx-lm 
+unsloth 
+pandas
+
