@@ -1,0 +1,7 @@
+transformers
+datasets
+accelerate
+evaluate
+peft
+bitsandbytes
+torch
